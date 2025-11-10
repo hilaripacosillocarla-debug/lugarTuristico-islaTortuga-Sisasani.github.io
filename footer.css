@@ -1,0 +1,41 @@
+/* FOOTER: MIS DERECHOS 🤣 */
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    margin: 0;
+}
+
+main {
+    flex: 1;
+}
+
+.footer {
+    background-color: rgba(30, 30, 30, 0.95);
+    color: white;
+    text-align: center;
+    padding: 8px 10px;
+    font-size: 14px;
+    line-height: 1.4;
+    box-shadow: 0 -1px 4px rgba(0,0,0,0.2);
+}
+
+.footer p {
+    margin: 3px 0;
+}
+
+/* Media queries para mis derechos */
+@media (max-width: 768px) {
+    .footer {
+        font-size: 13px;
+        padding: 6px 8px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .footer {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+}

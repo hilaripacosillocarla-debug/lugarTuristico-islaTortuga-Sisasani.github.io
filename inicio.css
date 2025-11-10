@@ -1,0 +1,102 @@
+/* PARTE DE INICIO */
+
+.inicio {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background: url("inicio.jpg") center/cover no-repeat;
+  display: block;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* evita cualquier contenido que sobresalga */
+}
+
+.inicio-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px; /* más espacio alrededor del texto */
+  box-sizing: border-box;
+}
+
+.inicio-texto h2 {
+  color: #fff;
+  font-size: 36px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.inicio-texto p {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+.btn-explorar {
+  background: #0077b6;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-explorar:hover {
+  background: #0096c7;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* MEDIA QUERIES PARA CELULARES */
+
+@media (max-width: 768px) {
+  .inicio-texto h2 {
+    font-size: 28px;
+  }
+  .inicio-texto p {
+    font-size: 16px;
+  }
+  .btn-explorar {
+    padding: 10px 20px;
+  }
+}
+/* FOOTER: MIS DERECHOS 🤣 */
+
+.footer {
+  background-color: rgba(30, 30, 30, 0.95);
+  color: white;
+  text-align: center;
+  padding: 8px 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  box-shadow: 0 -1px 4px rgba(0,0,0,0.2);
+}
+
+.footer p {
+  margin: 3px 0;
+}
+
+/* Media queries para mis derechos */
+@media (max-width: 768px) {
+  .footer {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .footer {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}

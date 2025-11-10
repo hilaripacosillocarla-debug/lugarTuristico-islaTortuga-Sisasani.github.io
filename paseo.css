@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7fbfd;
+  color: #333;
+}
+
+.hero {
+  background: url('paseo.jpg') center/cover no-repeat;
+  text-align: center;
+  color: white;
+  padding: 100px 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.article-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.article-content {
+  line-height: 1.7;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+.article-img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 30px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}

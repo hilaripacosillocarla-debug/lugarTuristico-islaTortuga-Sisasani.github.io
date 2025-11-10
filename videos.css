@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('fondoVideo.jpg') no-repeat center center/cover;
+  color: #fff;
+}
+
+.videos-header {
+  text-align: center;
+  background: rgba(0,0,0,0.6);
+  padding: 50px 20px;
+  border-radius: 15px;
+  margin: 30px auto;
+  width: 90%;
+}
+
+.videos-header h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 30px;
+}
+
+.video {
+  text-align: center;
+}
+
+.video video {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.video video:hover {
+  transform: scale(1.03);
+}
+
+.video p {
+  margin-top: 10px;
+  background: rgba(0,0,0,0.5);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 0.95em;
+}
+
+#lightbox-video {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#lightbox-video video {
+  width: 80%;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+@media (max-width: 600px) {
+  #lightbox-video video {
+    width: 95%;
+  }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isla Tortuga</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="inicio.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">
+    <img src="logo.jpg" alt="Logo Isla Tortuga">
+    <h1 class="titulo">Isla Tortuga</h1>
+  </div>
+
+    <!-- Menú hamburguesa -->
+    <button class="menu_btn" id="menu_btn" aria-label="Abrir menú">
+      <svg 
+        xmlns="http://www.w3.org/2000/svg" 
+        width="35" 
+        height="35" 
+        fill="currentColor" 
+        class="list_icon" 
+        viewBox="0 0 16 16">
+          <path fill-rule="evenodd" 
+          d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+      </svg>
+    </button>
+
+    <!-- Menú -->
+    <nav class="nav" id="nav">
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li class="submenu">
+          <a href="historias.html">Historias</a>
+        </li>
+        <li class="submenu">
+          <a href="#">Actividades</a>
+          <ul>
+            <li><a href="parapente.html">Presente el Parapente</a></li>
+            <li><a href="paseo.html">Paseos en patitos y lancha</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <a href="#">Galería</a>
+          <ul>
+            <li><a href="galeria.html">Fotos</a></li>
+            <li><a href="videos.html">Videos</a></li>
+          </ul>
+        </li>
+        <li class="submenu">
+          <a href="contactos.html">Contactos</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <script src="header.js"></script>
+
+  <!-- PARTE DE INICIO -->
+<section id="inicio" class="inicio">
+  <div class="inicio-overlay">
+    <div class="inicio-texto">
+      <h2>Bienvenidos a Isla Tortuga</h2>
+      <p>Descubre la belleza natural y las aventuras de nuestra isla.</p>
+      <a href="comunidad.html" class="btn-explorar"> Conoce las autoridades</a>
+    </div>
+  </div>
+</section>
+
+<script src="inicio.js"></script>
+
+
+<footer class="footer">
+  <p>© 2025 Isla Tortuga - Hilari Carla</p>
+  <p>Contacto: 71942143</p>
+</footer>
+</body>
+</html>
